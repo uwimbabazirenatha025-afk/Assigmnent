@@ -1,0 +1,32 @@
+var json_PROPOSED_HEALTH_FACILITIES_5 = {
+"type": "FeatureCollection",
+"name": "PROPOSED_HEALTH_FACILITIES_5",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "2", "X": 475030.0263, "Y": 4733916.2839000002 }, "geometry": { "type": "Point", "coordinates": [ 29.775472345168801, -2.406587785877072 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "4", "X": 465789.4132, "Y": 4729324.979 }, "geometry": { "type": "Point", "coordinates": [ 29.692372929912221, -2.448096651094396 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "5", "X": 467745.3148, "Y": 4731004.7117999997 }, "geometry": { "type": "Point", "coordinates": [ 29.709963809744945, -2.432908554684707 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "9", "X": 459194.8701, "Y": 4717784.3485000003 }, "geometry": { "type": "Point", "coordinates": [ 29.63304550073364, -2.552457882134466 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "10", "X": 455057.8571, "Y": 4719694.3832 }, "geometry": { "type": "Point", "coordinates": [ 29.595847925828515, -2.535171945170413 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "11", "X": 459351.8447, "Y": 4726262.2231000001 }, "geometry": { "type": "Point", "coordinates": [ 29.634478466048986, -2.475782360803321 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "15", "X": 463634.7378, "Y": 4727518.6489000004 }, "geometry": { "type": "Point", "coordinates": [ 29.672993976906419, -2.464429003734864 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "17", "X": 466154.4236, "Y": 4722768.9044000003 }, "geometry": { "type": "Point", "coordinates": [ 29.695641592068498, -2.507392516379308 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "21", "X": 479755.1495, "Y": 4727187.828 }, "geometry": { "type": "Point", "coordinates": [ 29.817951873491406, -2.4674489256318 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "22", "X": 471643.1394, "Y": 4727274.8553 }, "geometry": { "type": "Point", "coordinates": [ 29.745006668051644, -2.466649774345135 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "25", "X": 475341.6705, "Y": 4731902.5828 }, "geometry": { "type": "Point", "coordinates": [ 29.778271652811355, -2.424800904004631 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "26", "X": 478494.5283, "Y": 4734339.7566 }, "geometry": { "type": "Point", "coordinates": [ 29.806625231599543, -2.402762533083707 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "27", "X": 479782.7644, "Y": 4734559.4035 }, "geometry": { "type": "Point", "coordinates": [ 29.8182091270182, -2.400777559220496 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "29", "X": 465784.6581, "Y": 4712299.1048999997 }, "geometry": { "type": "Point", "coordinates": [ 29.692293947371098, -2.602083611346244 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "32", "X": 473048.7813, "Y": 4709217.7163000004 }, "geometry": { "type": "Point", "coordinates": [ 29.757615999157498, -2.629967020477209 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "34", "X": 469521.5863, "Y": 4709049.8224999998 }, "geometry": { "type": "Point", "coordinates": [ 29.725894302930399, -2.631478905309852 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "36", "X": 460589.5958, "Y": 4710762.5236999998 }, "geometry": { "type": "Point", "coordinates": [ 29.645570286284809, -2.615968490007996 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "38", "X": 470806.8093, "Y": 4703418.3033999996 }, "geometry": { "type": "Point", "coordinates": [ 29.737442033078814, -2.682414600498915 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "39", "X": 472707.1227, "Y": 4705701.3427999998 }, "geometry": { "type": "Point", "coordinates": [ 29.754537079759199, -2.661769631520649 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "40", "X": 470770.9322, "Y": 4707201.8036000002 }, "geometry": { "type": "Point", "coordinates": [ 29.737126623467525, -2.648195393513302 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "42", "X": 473303.0211, "Y": 4710081.6557999998 }, "geometry": { "type": "Point", "coordinates": [ 29.759903966166757, -2.62215371196972 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "44", "X": 466550.4328, "Y": 4717159.9709000001 }, "geometry": { "type": "Point", "coordinates": [ 29.699190993694426, -2.558122200854127 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "45", "X": 465746.1121, "Y": 4718170.7742999997 }, "geometry": { "type": "Point", "coordinates": [ 29.691960055439377, -2.548978479315084 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "47", "X": 469832.1736, "Y": 4723163.0047000004 }, "geometry": { "type": "Point", "coordinates": [ 29.728714452130575, -2.503835455867364 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "49", "X": 470026.9869, "Y": 4719588.626 }, "geometry": { "type": "Point", "coordinates": [ 29.730459658016496, -2.536163654282963 ] } }
+]
+}
